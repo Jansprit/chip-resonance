@@ -1,8 +1,8 @@
 {
-  "last_update_taipei": "2026-11-27T23:40:37.817728+08:00",
-  "snapshot_date": "2026-11-27",
-  "previous_snapshot_date": "2026-11-26",
-  "data_freshness_hours": 24,
+  "last_update_taipei": "2026-12-03T13:43:57.824765+08:00",
+  "snapshot_date": "2026-12-03",
+  "previous_snapshot_date": "2026-11-27",
+  "data_freshness_hours": 144,
   "sources": {
     "twse": {
       "status": "ok",
@@ -11,12 +11,12 @@
       "min_interval_sec": 3,
       "daily_quota": 500,
       "margin_count": 1248,
-      "valuation_count": 1087,
+      "valuation_count": 1086,
       "industry_count": 1098
     },
     "tpex": {
       "status": "ok",
-      "stocks_count": 896,
+      "stocks_count": 898,
       "min_interval_sec": 3,
       "daily_quota": 500
     },
@@ -25,7 +25,7 @@
       "reason": null,
       "min_interval_sec": 5,
       "daily_quota": 200,
-      "rows_count": 1640
+      "rows_count": 1620
     },
     "mops": {
       "status": "ok",
@@ -34,14 +34,14 @@
       "rows_count": 20,
       "stocks_count": 20,
       "pledge_events": 21,
-      "note": "董監事持股餘額明細：20/20 檔成功（資料年月 11510）；近 12 月質設異動 21 筆"
+      "note": "董監事持股餘額明細：20/20 檔成功（資料年月 11510, 11511）；近 12 月質設異動 21 筆"
     },
     "tdcc": {
       "status": "ok",
       "min_interval_sec": 1,
       "daily_quota": 100,
-      "rows_count": 61950,
-      "stocks_count": 4130,
+      "rows_count": 62055,
+      "stocks_count": 4137,
       "public_history": true,
       "published_stocks": 43,
       "trend_codes": 43

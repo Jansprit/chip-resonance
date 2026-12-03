@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-27",
-  "published_at": "2026-12-02",
+  "as_of": "2026-12-02",
+  "published_at": "2026-12-07",
   "mode": "point_in_time",
   "scoring_mode": "strict",
   "coverage": {
@@ -13,8 +13,8 @@
     {
       "code": "2330",
       "name": "台積電",
-      "price": 2145,
-      "score": 35.1,
+      "price": 2310,
+      "score": 35.9,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -75,8 +75,8 @@
     {
       "code": "2454",
       "name": "聯發科",
-      "price": 3705,
-      "score": 50.1,
+      "price": 3925,
+      "score": 52.2,
       "tier": "C",
       "factors": {
         "F1": 20,
@@ -85,8 +85,8 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
-        "F10": 50
+        "F8": 60,
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -137,8 +137,8 @@
     {
       "code": "3711",
       "name": "日月光投控",
-      "price": 511,
-      "score": 33.7,
+      "price": 564,
+      "score": 39.8,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -147,8 +147,8 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
-        "F10": 50
+        "F8": 60,
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -199,8 +199,8 @@
     {
       "code": "5347",
       "name": "世界先進",
-      "price": 121.5,
-      "score": 41.9,
+      "price": 124,
+      "score": 41.3,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -210,7 +210,7 @@
         "F5": null,
         "F6": null,
         "F8": 30,
-        "F10": 50
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -259,13 +259,13 @@
     {
       "code": "2884",
       "name": "玉山金",
-      "price": 40,
-      "score": 79.3,
+      "price": 39.1,
+      "score": 77.3,
       "tier": "A",
       "factors": {
         "F1": 45,
-        "F2": 100,
-        "F3": 70,
+        "F2": 0,
+        "F3": 100,
         "F4": null,
         "F5": null,
         "F6": null,
@@ -321,12 +321,12 @@
     {
       "code": "2882",
       "name": "國泰金",
-      "price": 104.5,
-      "score": 77.3,
-      "tier": "A",
+      "price": 102,
+      "score": 52.2,
+      "tier": "C",
       "factors": {
-        "F1": 62,
-        "F2": 100,
+        "F1": 20,
+        "F2": 0,
         "F3": 50,
         "F4": null,
         "F5": null,
@@ -383,12 +383,12 @@
     {
       "code": "2891",
       "name": "中信金",
-      "price": 68.9,
-      "score": 75.3,
-      "tier": "A",
+      "price": 66.5,
+      "score": 64.1,
+      "tier": "B",
       "factors": {
         "F1": 45,
-        "F2": 100,
+        "F2": 0,
         "F3": 70,
         "F4": null,
         "F5": null,
@@ -445,13 +445,13 @@
     {
       "code": "2886",
       "name": "兆豐金",
-      "price": 48.25,
-      "score": 74.6,
-      "tier": "B",
+      "price": 49,
+      "score": 51.8,
+      "tier": "C",
       "factors": {
-        "F1": 65,
-        "F2": 100,
-        "F3": 50,
+        "F1": 45,
+        "F2": 0,
+        "F3": 30,
         "F4": null,
         "F5": null,
         "F6": null,
@@ -507,132 +507,8 @@
     {
       "code": "3037",
       "name": "欣興",
-      "price": 643,
-      "score": 41.9,
-      "tier": "D",
-      "factors": {
-        "F1": 20,
-        "F2": 0,
-        "F3": 50,
-        "F4": null,
-        "F5": null,
-        "F6": null,
-        "F8": 30,
-        "F10": 50
-      },
-      "available": {
-        "F1": true,
-        "F2": true,
-        "F3": true,
-        "F4": false,
-        "F5": false,
-        "F6": false,
-        "F8": true,
-        "F10": true
-      },
-      "provenance": {
-        "code": "illustrative",
-        "name": "illustrative",
-        "industry": "illustrative",
-        "price": "real",
-        "avg_volume": "real",
-        "director_pledge": "real",
-        "eps_q4": "illustrative",
-        "list_year": "illustrative",
-        "warning": "illustrative",
-        "margin_pct": "real",
-        "dt_ratio": "illustrative",
-        "pct_1000up_now": "real",
-        "pct_1000up_w1": "real",
-        "pct_1000up_w2": "real",
-        "pct_1000up_w3": "real",
-        "pct_400up": "real",
-        "pct_400up_52w_high": "illustrative",
-        "holder_cnt_change_8w": "illustrative",
-        "avg_lot_change_8w": "illustrative",
-        "drawdown_120d": "real",
-        "ret_60d": "real",
-        "industry_ret_60d_med": "real",
-        "director_holding_change_3m": "real",
-        "div_years": "illustrative",
-        "yield_now": "real",
-        "yield_5y_avg": "illustrative",
-        "crash_60d": "real",
-        "pct_1000up_trend": "real",
-        "is_60d_high": "real",
-        "date": "real",
-        "exchange": "real",
-        "short_ratio": "real",
-        "industry_cid": "real"
-      }
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "price": 731,
-      "score": 43.1,
-      "tier": "D",
-      "factors": {
-        "F1": 20,
-        "F2": 0,
-        "F3": 50,
-        "F4": null,
-        "F5": null,
-        "F6": null,
-        "F8": 30,
-        "F10": 70
-      },
-      "available": {
-        "F1": true,
-        "F2": true,
-        "F3": true,
-        "F4": false,
-        "F5": false,
-        "F6": false,
-        "F8": true,
-        "F10": true
-      },
-      "provenance": {
-        "code": "illustrative",
-        "name": "illustrative",
-        "industry": "illustrative",
-        "price": "real",
-        "avg_volume": "real",
-        "director_pledge": "real",
-        "eps_q4": "illustrative",
-        "list_year": "illustrative",
-        "warning": "illustrative",
-        "margin_pct": "real",
-        "dt_ratio": "illustrative",
-        "pct_1000up_now": "real",
-        "pct_1000up_w1": "real",
-        "pct_1000up_w2": "real",
-        "pct_1000up_w3": "real",
-        "pct_400up": "real",
-        "pct_400up_52w_high": "illustrative",
-        "holder_cnt_change_8w": "illustrative",
-        "avg_lot_change_8w": "illustrative",
-        "drawdown_120d": "real",
-        "ret_60d": "real",
-        "industry_ret_60d_med": "real",
-        "director_holding_change_3m": "real",
-        "div_years": "illustrative",
-        "yield_now": "real",
-        "yield_5y_avg": "illustrative",
-        "crash_60d": "real",
-        "pct_1000up_trend": "real",
-        "is_60d_high": "real",
-        "date": "real",
-        "exchange": "real",
-        "short_ratio": "real",
-        "industry_cid": "real"
-      }
-    },
-    {
-      "code": "3189",
-      "name": "景碩",
-      "price": 530,
-      "score": 33.7,
+      "price": 759,
+      "score": 34.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -691,10 +567,134 @@
       }
     },
     {
+      "code": "8046",
+      "name": "南電",
+      "price": 733,
+      "score": 54.1,
+      "tier": "C",
+      "factors": {
+        "F1": 45,
+        "F2": 0,
+        "F3": 50,
+        "F4": null,
+        "F5": null,
+        "F6": null,
+        "F8": 50,
+        "F10": 70
+      },
+      "available": {
+        "F1": true,
+        "F2": true,
+        "F3": true,
+        "F4": false,
+        "F5": false,
+        "F6": false,
+        "F8": true,
+        "F10": true
+      },
+      "provenance": {
+        "code": "illustrative",
+        "name": "illustrative",
+        "industry": "illustrative",
+        "price": "real",
+        "avg_volume": "real",
+        "director_pledge": "real",
+        "eps_q4": "illustrative",
+        "list_year": "illustrative",
+        "warning": "illustrative",
+        "margin_pct": "real",
+        "dt_ratio": "illustrative",
+        "pct_1000up_now": "real",
+        "pct_1000up_w1": "real",
+        "pct_1000up_w2": "real",
+        "pct_1000up_w3": "real",
+        "pct_400up": "real",
+        "pct_400up_52w_high": "illustrative",
+        "holder_cnt_change_8w": "illustrative",
+        "avg_lot_change_8w": "illustrative",
+        "drawdown_120d": "real",
+        "ret_60d": "real",
+        "industry_ret_60d_med": "real",
+        "director_holding_change_3m": "real",
+        "div_years": "illustrative",
+        "yield_now": "real",
+        "yield_5y_avg": "illustrative",
+        "crash_60d": "real",
+        "pct_1000up_trend": "real",
+        "is_60d_high": "real",
+        "date": "real",
+        "exchange": "real",
+        "short_ratio": "real",
+        "industry_cid": "real"
+      }
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "price": 580,
+      "score": 40.2,
+      "tier": "D",
+      "factors": {
+        "F1": 20,
+        "F2": 0,
+        "F3": 50,
+        "F4": null,
+        "F5": null,
+        "F6": null,
+        "F8": 30,
+        "F10": 50
+      },
+      "available": {
+        "F1": true,
+        "F2": true,
+        "F3": true,
+        "F4": false,
+        "F5": false,
+        "F6": false,
+        "F8": true,
+        "F10": true
+      },
+      "provenance": {
+        "code": "illustrative",
+        "name": "illustrative",
+        "industry": "illustrative",
+        "price": "real",
+        "avg_volume": "real",
+        "director_pledge": "real",
+        "eps_q4": "illustrative",
+        "list_year": "illustrative",
+        "warning": "illustrative",
+        "margin_pct": "real",
+        "dt_ratio": "illustrative",
+        "pct_1000up_now": "real",
+        "pct_1000up_w1": "real",
+        "pct_1000up_w2": "real",
+        "pct_1000up_w3": "real",
+        "pct_400up": "real",
+        "pct_400up_52w_high": "illustrative",
+        "holder_cnt_change_8w": "illustrative",
+        "avg_lot_change_8w": "illustrative",
+        "drawdown_120d": "real",
+        "ret_60d": "real",
+        "industry_ret_60d_med": "real",
+        "director_holding_change_3m": "real",
+        "div_years": "illustrative",
+        "yield_now": "real",
+        "yield_5y_avg": "illustrative",
+        "crash_60d": "real",
+        "pct_1000up_trend": "real",
+        "is_60d_high": "real",
+        "date": "real",
+        "exchange": "real",
+        "short_ratio": "real",
+        "industry_cid": "real"
+      }
+    },
+    {
       "code": "4133",
       "name": "亞諾法",
-      "price": 17.95,
-      "score": 40.8,
+      "price": 17.85,
+      "score": 42.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -754,8 +754,8 @@
     {
       "code": "2603",
       "name": "長榮",
-      "price": 254,
-      "score": 42.6,
+      "price": 256,
+      "score": 40.5,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -764,7 +764,7 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 50,
+        "F8": 30,
         "F10": 0
       },
       "available": {
@@ -816,8 +816,8 @@
     {
       "code": "2609",
       "name": "陽明",
-      "price": 56.3,
-      "score": 67.1,
+      "price": 57.1,
+      "score": 67.2,
       "tier": "B",
       "factors": {
         "F1": 45,
@@ -878,8 +878,8 @@
     {
       "code": "2615",
       "name": "萬海",
-      "price": 100,
-      "score": 52.2,
+      "price": 105,
+      "score": 51.3,
       "tier": "C",
       "factors": {
         "F1": 20,
@@ -940,8 +940,8 @@
     {
       "code": "2618",
       "name": "長榮航",
-      "price": 46.05,
-      "score": 72,
+      "price": 46.85,
+      "score": 74.6,
       "tier": "B",
       "factors": {
         "F1": 100,
@@ -1002,17 +1002,17 @@
     {
       "code": "2317",
       "name": "鴻海",
-      "price": 216.5,
-      "score": 58.8,
-      "tier": "C",
+      "price": 224,
+      "score": 38.1,
+      "tier": "D",
       "factors": {
-        "F1": 45,
+        "F1": 20,
         "F2": 0,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 100,
+        "F8": 60,
         "F10": 0
       },
       "available": {
@@ -1064,8 +1064,8 @@
     {
       "code": "2227",
       "name": "裕隆",
-      "price": 35.95,
-      "score": 33.3,
+      "price": 34.75,
+      "score": 31.9,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1125,17 +1125,17 @@
     {
       "code": "1326",
       "name": "台化",
-      "price": 62.9,
-      "score": 38.7,
-      "tier": "D",
+      "price": 64.4,
+      "score": 76.9,
+      "tier": "A",
       "factors": {
-        "F1": 20,
-        "F2": 0,
+        "F1": 45,
+        "F2": 100,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
+        "F8": 100,
         "F10": 70
       },
       "available": {
@@ -1187,18 +1187,18 @@
     {
       "code": "1303",
       "name": "南亞",
-      "price": 244,
-      "score": 37.2,
-      "tier": "D",
+      "price": 254,
+      "score": 55.7,
+      "tier": "C",
       "factors": {
         "F1": 20,
-        "F2": 0,
+        "F2": 100,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
-        "F10": 50
+        "F8": 60,
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -1249,17 +1249,17 @@
     {
       "code": "1216",
       "name": "統一",
-      "price": 78.5,
-      "score": 49.3,
-      "tier": "C",
+      "price": 75.8,
+      "score": 31.9,
+      "tier": "D",
       "factors": {
-        "F1": 45,
+        "F1": 20,
         "F2": 0,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 50,
+        "F8": 30,
         "F10": 0
       },
       "available": {
@@ -1311,8 +1311,8 @@
     {
       "code": "2912",
       "name": "統一超",
-      "price": 207.5,
-      "score": 39,
+      "price": 202.5,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1373,8 +1373,8 @@
     {
       "code": "1707",
       "name": "葡萄王",
-      "price": 76.8,
-      "score": 33.3,
+      "price": 77.3,
+      "score": 31.9,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1435,18 +1435,18 @@
     {
       "code": "2327",
       "name": "國巨",
-      "price": 339.5,
-      "score": 37.2,
-      "tier": "D",
+      "price": 374,
+      "score": 54.2,
+      "tier": "C",
       "factors": {
-        "F1": 20,
+        "F1": 45,
         "F2": 0,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
-        "F10": 50
+        "F8": 50,
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -1497,8 +1497,8 @@
     {
       "code": "2308",
       "name": "台達電",
-      "price": 1120,
-      "score": 38.7,
+      "price": 1125,
+      "score": 37.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1559,8 +1559,8 @@
     {
       "code": "2474",
       "name": "可成",
-      "price": 198,
-      "score": 58.8,
+      "price": 199,
+      "score": 49,
       "tier": "C",
       "factors": {
         "F1": 45,
@@ -1569,7 +1569,7 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 100,
+        "F8": 50,
         "F10": 0
       },
       "available": {
@@ -1621,8 +1621,8 @@
     {
       "code": "6669",
       "name": "緯穎",
-      "price": 1570,
-      "score": 57.1,
+      "price": 1555,
+      "score": 56.5,
       "tier": "C",
       "factors": {
         "F1": 45,
@@ -1683,17 +1683,17 @@
     {
       "code": "5269",
       "name": "祥碩",
-      "price": 1125,
-      "score": 65.2,
+      "price": 1170,
+      "score": 74.4,
       "tier": "B",
       "factors": {
-        "F1": 66,
+        "F1": 64,
         "F2": 0,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 50,
+        "F8": 100,
         "F10": 70
       },
       "available": {
@@ -1745,8 +1745,8 @@
     {
       "code": "2610",
       "name": "華航",
-      "price": 21.8,
-      "score": 97.7,
+      "price": 21.85,
+      "score": 100,
       "tier": "A",
       "factors": {
         "F1": 100,
@@ -1807,8 +1807,8 @@
     {
       "code": "2634",
       "name": "漢翔",
-      "price": 47.55,
-      "score": 69,
+      "price": 48.1,
+      "score": 66.5,
       "tier": "B",
       "factors": {
         "F1": 45,
@@ -1818,7 +1818,7 @@
         "F5": null,
         "F6": null,
         "F8": 50,
-        "F10": 100
+        "F10": 70
       },
       "available": {
         "F1": true,
@@ -1869,8 +1869,8 @@
     {
       "code": "3231",
       "name": "緯創",
-      "price": 167,
-      "score": 39,
+      "price": 165,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1931,8 +1931,8 @@
     {
       "code": "2382",
       "name": "廣達",
-      "price": 281,
-      "score": 33.3,
+      "price": 273.5,
+      "score": 31.9,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1993,8 +1993,8 @@
     {
       "code": "2379",
       "name": "瑞昱",
-      "price": 730,
-      "score": 39,
+      "price": 729,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2055,8 +2055,8 @@
     {
       "code": "3034",
       "name": "聯詠",
-      "price": 446,
-      "score": 33.3,
+      "price": 454.5,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2065,7 +2065,7 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
+        "F8": 60,
         "F10": 0
       },
       "available": {
@@ -2117,8 +2117,8 @@
     {
       "code": "2383",
       "name": "台光電",
-      "price": 3660,
-      "score": 38.7,
+      "price": 4180,
+      "score": 37.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2179,8 +2179,8 @@
     {
       "code": "2357",
       "name": "華碩",
-      "price": 799,
-      "score": 39,
+      "price": 806,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2241,17 +2241,17 @@
     {
       "code": "6505",
       "name": "台塑化",
-      "price": 85.9,
-      "score": 33.3,
-      "tier": "D",
+      "price": 85.7,
+      "score": 61.3,
+      "tier": "B",
       "factors": {
-        "F1": 20,
-        "F2": 0,
+        "F1": 45,
+        "F2": 100,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
+        "F8": 50,
         "F10": 0
       },
       "available": {
