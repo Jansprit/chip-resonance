@@ -1,17 +1,17 @@
 {
-  "last_update_taipei": "2026-12-03T13:43:57.824765+08:00",
-  "snapshot_date": "2026-12-03",
-  "previous_snapshot_date": "2026-11-27",
-  "data_freshness_hours": 144,
+  "last_update_taipei": "2026-12-04T14:24:37.153873+08:00",
+  "snapshot_date": "2026-12-04",
+  "previous_snapshot_date": "2026-12-03",
+  "data_freshness_hours": 24,
   "sources": {
     "twse": {
       "status": "ok",
-      "stocks_count": 1092,
+      "stocks_count": 1091,
       "indices_count": 132,
       "min_interval_sec": 3,
       "daily_quota": 500,
-      "margin_count": 1248,
-      "valuation_count": 1086,
+      "margin_count": 1249,
+      "valuation_count": 1084,
       "industry_count": 1098
     },
     "tpex": {
