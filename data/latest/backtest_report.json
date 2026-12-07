@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T14:24:40+08:00",
+  "generated_at": "2026-12-08T01:36:06+08:00",
   "mode": "point_in_time",
   "sufficient_data": true,
   "sufficient_for_strategy": true,
   "min_weeks_required": 8,
   "min_weeks_for_strategy": 12,
-  "snapshot_count": 21,
+  "snapshot_count": 22,
   "snapshot_dates": [
     "2026-10-22",
     "2026-10-27",
@@ -27,7 +27,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-07"
   ],
   "rebalance_dates": [
     "2026-10-27",
@@ -50,21 +51,22 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-10"
   ],
   "holding_weeks": 4,
   "quantiles": 5,
   "price_series_count": 43,
   "forward_return_samples": 152,
   "factor_row_coverage": {
-    "F1": 629,
-    "F2": 781,
-    "F3": 340,
+    "F1": 666,
+    "F2": 818,
+    "F3": 356,
     "F4": 0,
     "F5": 0,
     "F6": 0,
-    "F8": 781,
-    "F10": 629
+    "F8": 818,
+    "F10": 666
   },
   "walk_forward_segments": 0,
   "walk_forward": [],
@@ -523,5 +525,5 @@
       }
     }
   },
-  "note": "已累積 21 週 point-in-time 快照，本報告的統計結果可用於因子去留判斷。"
+  "note": "已累積 22 週 point-in-time 快照，本報告的統計結果可用於因子去留判斷。"
 }

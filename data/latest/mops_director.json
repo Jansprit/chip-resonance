@@ -64,12 +64,12 @@
   },
   {
     "code": "2891",
-    "period": "11510",
-    "rows": 1533,
-    "holding_total": 155314684239.0,
+    "period": "11511",
+    "rows": 396,
+    "holding_total": 43149675500.0,
     "pledged_total": 265881484.0,
-    "pledge_pct": 0.1712,
-    "director_holding_change_3m": 7.4557
+    "pledge_pct": 0.6162,
+    "director_holding_change_3m": -71.9578
   },
   {
     "code": "2886",
@@ -91,7 +91,7 @@
   },
   {
     "code": "8046",
-    "period": "11510",
+    "period": "11511",
     "rows": 30,
     "holding_total": 1580145829.0,
     "pledged_total": 0.0,
@@ -118,7 +118,7 @@
   },
   {
     "code": "4128",
-    "period": "11510",
+    "period": "11511",
     "rows": 22,
     "holding_total": 48718408.0,
     "pledged_total": 0.0,
@@ -136,12 +136,12 @@
   },
   {
     "code": "6446",
-    "period": "11510",
+    "period": "11511",
     "rows": 27,
-    "holding_total": 54302423.0,
+    "holding_total": 54272615.0,
     "pledged_total": 28466495.0,
-    "pledge_pct": 52.4221,
-    "director_holding_change_3m": 0.8673
+    "pledge_pct": 52.4509,
+    "director_holding_change_3m": 0.1132
   },
   {
     "code": "2603",
@@ -154,16 +154,16 @@
   },
   {
     "code": "2609",
-    "period": "11510",
+    "period": "11511",
     "rows": 82,
     "holding_total": 4836000009.0,
     "pledged_total": 0.0,
     "pledge_pct": 0.0,
-    "director_holding_change_3m": -0.0004
+    "director_holding_change_3m": -0.0003
   },
   {
     "code": "2615",
-    "period": "11510",
+    "period": "11511",
     "rows": 43,
     "holding_total": 521191402.0,
     "pledged_total": 89428062.0,
