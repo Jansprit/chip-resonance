@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T03:28:34+08:00",
+  "generated_at": "2026-12-11T05:24:18+08:00",
   "total": 12,
-  "ok": 11,
+  "ok": 12,
   "blocked": 0,
-  "empty": 1,
+  "empty": 0,
   "error": 0,
   "public_total": 12,
-  "public_ok": 11,
-  "degraded": true,
+  "public_ok": 12,
+  "degraded": false,
   "categories": [
     "public"
   ],
@@ -20,11 +20,11 @@
       "description": "TWSE 每日收盤行情（全市場）",
       "status": "ok",
       "http_status": 200,
-      "records": 1396,
-      "latency_ms": 2401,
+      "records": 1399,
+      "latency_ms": 2460,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:08+08:00"
+      "checked_at": "2026-12-11T05:23:46+08:00"
     },
     {
       "name": "twse_mi_index",
@@ -35,10 +35,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 266,
-      "latency_ms": 770,
+      "latency_ms": 869,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:09+08:00"
+      "checked_at": "2026-12-11T05:23:46+08:00"
     },
     {
       "name": "twse_margin",
@@ -48,11 +48,11 @@
       "description": "TWSE 融資融券餘額 → F9 融資使用率 / 融券比率",
       "status": "ok",
       "http_status": 200,
-      "records": 1317,
-      "latency_ms": 1751,
+      "records": 1320,
+      "latency_ms": 1118,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:10+08:00"
+      "checked_at": "2026-12-11T05:23:48+08:00"
     },
     {
       "name": "twse_valuation",
@@ -63,10 +63,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1087,
-      "latency_ms": 1151,
+      "latency_ms": 836,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:11+08:00"
+      "checked_at": "2026-12-11T05:23:48+08:00"
     },
     {
       "name": "twse_company_basic",
@@ -77,10 +77,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1098,
-      "latency_ms": 1653,
+      "latency_ms": 1656,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:13+08:00"
+      "checked_at": "2026-12-11T05:23:50+08:00"
     },
     {
       "name": "twse_stock_day",
@@ -90,25 +90,25 @@
       "description": "TWSE 月線 OHLCV（官方，價格歷史交叉校驗用）",
       "status": "ok",
       "http_status": 200,
-      "records": 7,
-      "latency_ms": 1377,
+      "records": 8,
+      "latency_ms": 1598,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:14+08:00"
+      "checked_at": "2026-12-11T05:23:52+08:00"
     },
     {
       "name": "twse_fund_t86",
       "category": "public",
       "method": "GET",
-      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&response=json",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&response=json",
       "description": "TWSE 三大法人買賣超",
       "status": "ok",
       "http_status": 200,
-      "records": 7,
-      "latency_ms": 1965,
+      "records": 8,
+      "latency_ms": 1243,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:16+08:00"
+      "checked_at": "2026-12-11T05:23:53+08:00"
     },
     {
       "name": "tpex_daily_close",
@@ -118,11 +118,11 @@
       "description": "TPEx 上櫃每日收盤行情",
       "status": "ok",
       "http_status": 200,
-      "records": 13802,
-      "latency_ms": 11082,
+      "records": 13805,
+      "latency_ms": 15121,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:28+08:00"
+      "checked_at": "2026-12-11T05:24:08+08:00"
     },
     {
       "name": "tdcc_chip_grades",
@@ -133,10 +133,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 70465,
-      "latency_ms": 2423,
+      "latency_ms": 6455,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:30+08:00"
+      "checked_at": "2026-12-11T05:24:15+08:00"
     },
     {
       "name": "tdcc_holder_index",
@@ -147,10 +147,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 19999,
-      "latency_ms": 2055,
+      "latency_ms": 1890,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:32+08:00"
+      "checked_at": "2026-12-11T05:24:16+08:00"
     },
     {
       "name": "yahoo_chart",
@@ -161,10 +161,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 487,
-      "latency_ms": 257,
+      "latency_ms": 226,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:32+08:00"
+      "checked_at": "2026-12-11T05:24:17+08:00"
     },
     {
       "name": "mops_director",
@@ -172,13 +172,13 @@
       "method": "POST",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_stapap1",
       "description": "MOPS 董監持股 → F3 董監籌碼背離",
-      "status": "empty",
+      "status": "ok",
       "http_status": 200,
-      "records": 0,
-      "latency_ms": 1541,
+      "records": 63,
+      "latency_ms": 867,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-10T03:28:34+08:00"
+      "checked_at": "2026-12-11T05:24:18+08:00"
     }
   ]
 }
