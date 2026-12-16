@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-14",
-  "published_at": "2026-12-17",
+  "as_of": "2026-12-15",
+  "published_at": "2026-12-18",
   "mode": "point_in_time",
   "scoring_mode": "strict",
   "coverage": {
@@ -13,9 +13,9 @@
     {
       "code": "2330",
       "name": "台積電",
-      "price": 2050,
-      "score": 59.5,
-      "tier": "C",
+      "price": 2000,
+      "score": 60.2,
+      "tier": "B",
       "factors": {
         "F1": 45,
         "F2": 0,
@@ -75,13 +75,13 @@
     {
       "code": "2454",
       "name": "聯發科",
-      "price": 3450,
-      "score": 61.8,
-      "tier": "B",
+      "price": 3355,
+      "score": 55.8,
+      "tier": "C",
       "factors": {
         "F1": 45,
         "F2": 0,
-        "F3": 50,
+        "F3": 30,
         "F4": null,
         "F5": null,
         "F6": null,
@@ -137,8 +137,8 @@
     {
       "code": "3711",
       "name": "日月光投控",
-      "price": 504,
-      "score": 36.5,
+      "price": 482.5,
+      "score": 37.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -199,8 +199,8 @@
     {
       "code": "5347",
       "name": "世界先進",
-      "price": 111,
-      "score": 42,
+      "price": 106,
+      "score": 42.5,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -259,17 +259,17 @@
     {
       "code": "2884",
       "name": "玉山金",
-      "price": 38.25,
-      "score": 64.8,
-      "tier": "B",
+      "price": 37.6,
+      "score": 50.1,
+      "tier": "C",
       "factors": {
         "F1": 20,
         "F2": 0,
-        "F3": 100,
+        "F3": 70,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 60,
+        "F8": 30,
         "F10": 70
       },
       "available": {
@@ -321,8 +321,8 @@
     {
       "code": "2882",
       "name": "國泰金",
-      "price": 93.5,
-      "score": 48.2,
+      "price": 90.6,
+      "score": 48.8,
       "tier": "C",
       "factors": {
         "F1": 20,
@@ -383,13 +383,13 @@
     {
       "code": "2891",
       "name": "中信金",
-      "price": 57.2,
-      "score": 45.6,
+      "price": 55.3,
+      "score": 55.7,
       "tier": "C",
       "factors": {
         "F1": 20,
         "F2": 0,
-        "F3": 70,
+        "F3": 100,
         "F4": null,
         "F5": null,
         "F6": null,
@@ -445,8 +445,8 @@
     {
       "code": "2886",
       "name": "兆豐金",
-      "price": 47.1,
-      "score": 37.5,
+      "price": 47,
+      "score": 38.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -507,8 +507,8 @@
     {
       "code": "3037",
       "name": "欣興",
-      "price": 605,
-      "score": 35.3,
+      "price": 564,
+      "score": 36,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -569,8 +569,8 @@
     {
       "code": "8046",
       "name": "南電",
-      "price": 516,
-      "score": 42,
+      "price": 483.5,
+      "score": 42.5,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -631,8 +631,8 @@
     {
       "code": "3189",
       "name": "景碩",
-      "price": 418,
-      "score": 42,
+      "price": 389,
+      "score": 42.5,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -693,8 +693,8 @@
     {
       "code": "4133",
       "name": "亞諾法",
-      "price": 18.25,
-      "score": 50.9,
+      "price": 18.15,
+      "score": 51.4,
       "tier": "C",
       "factors": {
         "F1": 20,
@@ -755,17 +755,17 @@
     {
       "code": "2603",
       "name": "長榮",
-      "price": 251.5,
-      "score": 61.8,
+      "price": 247,
+      "score": 70.9,
       "tier": "B",
       "factors": {
         "F1": 45,
-        "F2": 100,
+        "F2": 81,
         "F3": 30,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 50,
+        "F8": 100,
         "F10": 0
       },
       "available": {
@@ -817,12 +817,12 @@
     {
       "code": "2609",
       "name": "陽明",
-      "price": 57,
-      "score": 76.9,
+      "price": 56.5,
+      "score": 77.4,
       "tier": "A",
       "factors": {
         "F1": 45,
-        "F2": 100,
+        "F2": 81,
         "F3": 50,
         "F4": null,
         "F5": null,
@@ -879,17 +879,17 @@
     {
       "code": "2615",
       "name": "萬海",
-      "price": 100,
-      "score": 76.9,
-      "tier": "A",
+      "price": 97.9,
+      "score": 68.9,
+      "tier": "B",
       "factors": {
         "F1": 45,
-        "F2": 100,
+        "F2": 81,
         "F3": 50,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 100,
+        "F8": 50,
         "F10": 0
       },
       "available": {
@@ -941,12 +941,12 @@
     {
       "code": "2618",
       "name": "長榮航",
-      "price": 44.85,
-      "score": 70.3,
+      "price": 43.35,
+      "score": 70.9,
       "tier": "B",
       "factors": {
         "F1": 45,
-        "F2": 100,
+        "F2": 81,
         "F3": 30,
         "F4": null,
         "F5": null,
@@ -1003,8 +1003,8 @@
     {
       "code": "2317",
       "name": "鴻海",
-      "price": 209,
-      "score": 40.8,
+      "price": 206,
+      "score": 41,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1065,8 +1065,8 @@
     {
       "code": "2227",
       "name": "裕隆",
-      "price": 33.75,
-      "score": 34,
+      "price": 33,
+      "score": 34.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1126,8 +1126,8 @@
     {
       "code": "1326",
       "name": "台化",
-      "price": 56.3,
-      "score": 64.3,
+      "price": 54.6,
+      "score": 64.5,
       "tier": "B",
       "factors": {
         "F1": 45,
@@ -1188,8 +1188,8 @@
     {
       "code": "1303",
       "name": "南亞",
-      "price": 201.5,
-      "score": 39.5,
+      "price": 186.5,
+      "score": 39.7,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1250,8 +1250,8 @@
     {
       "code": "1216",
       "name": "統一",
-      "price": 78.5,
-      "score": 34,
+      "price": 78.4,
+      "score": 34.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1313,7 +1313,7 @@
       "code": "2912",
       "name": "統一超",
       "price": 204.5,
-      "score": 40.8,
+      "score": 41,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1374,8 +1374,8 @@
     {
       "code": "1707",
       "name": "葡萄王",
-      "price": 76.4,
-      "score": 40.8,
+      "price": 74.2,
+      "score": 41,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1436,8 +1436,8 @@
     {
       "code": "2327",
       "name": "國巨",
-      "price": 324,
-      "score": 39.5,
+      "price": 330,
+      "score": 39.7,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1498,8 +1498,8 @@
     {
       "code": "2308",
       "name": "台達電",
-      "price": 940,
-      "score": 39.5,
+      "price": 919,
+      "score": 39.7,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1560,8 +1560,8 @@
     {
       "code": "2474",
       "name": "可成",
-      "price": 200.5,
-      "score": 58.8,
+      "price": 202.5,
+      "score": 59,
       "tier": "C",
       "factors": {
         "F1": 45,
@@ -1622,8 +1622,8 @@
     {
       "code": "6669",
       "name": "緯穎",
-      "price": 1395,
-      "score": 66.7,
+      "price": 1370,
+      "score": 66.9,
       "tier": "B",
       "factors": {
         "F1": 45,
@@ -1685,7 +1685,7 @@
       "code": "5269",
       "name": "祥碩",
       "price": 1070,
-      "score": 39.5,
+      "score": 39.7,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1746,17 +1746,17 @@
     {
       "code": "2610",
       "name": "華航",
-      "price": 22.2,
-      "score": 48.3,
+      "price": 21.5,
+      "score": 55.3,
       "tier": "C",
       "factors": {
         "F1": 20,
-        "F2": 100,
+        "F2": 81,
         "F3": null,
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 30,
+        "F8": 60,
         "F10": 0
       },
       "available": {
@@ -1808,12 +1808,12 @@
     {
       "code": "2634",
       "name": "漢翔",
-      "price": 52,
-      "score": 53.8,
+      "price": 52.3,
+      "score": 54,
       "tier": "C",
       "factors": {
         "F1": 20,
-        "F2": 100,
+        "F2": 81,
         "F3": null,
         "F4": null,
         "F5": null,
@@ -1870,8 +1870,8 @@
     {
       "code": "3231",
       "name": "緯創",
-      "price": 146.5,
-      "score": 34,
+      "price": 141,
+      "score": 34.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -1932,8 +1932,8 @@
     {
       "code": "2382",
       "name": "廣達",
-      "price": 265,
-      "score": 76.4,
+      "price": 258.5,
+      "score": 76.5,
       "tier": "A",
       "factors": {
         "F1": 67,
@@ -1994,8 +1994,8 @@
     {
       "code": "2379",
       "name": "瑞昱",
-      "price": 657,
-      "score": 40.8,
+      "price": 629,
+      "score": 34.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2004,7 +2004,7 @@
         "F4": null,
         "F5": null,
         "F6": null,
-        "F8": 60,
+        "F8": 30,
         "F10": 0
       },
       "available": {
@@ -2056,8 +2056,8 @@
     {
       "code": "3034",
       "name": "聯詠",
-      "price": 438.5,
-      "score": 34,
+      "price": 427,
+      "score": 34.2,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2118,8 +2118,8 @@
     {
       "code": "2383",
       "name": "台光電",
-      "price": 3660,
-      "score": 37.9,
+      "price": 3550,
+      "score": 38.1,
       "tier": "D",
       "factors": {
         "F1": 20,
@@ -2180,8 +2180,8 @@
     {
       "code": "2357",
       "name": "華碩",
-      "price": 742,
-      "score": 58.8,
+      "price": 713,
+      "score": 59,
       "tier": "C",
       "factors": {
         "F1": 45,
@@ -2242,8 +2242,8 @@
     {
       "code": "6505",
       "name": "台塑化",
-      "price": 73.1,
-      "score": 58.8,
+      "price": 70.9,
+      "score": 59,
       "tier": "C",
       "factors": {
         "F1": 45,

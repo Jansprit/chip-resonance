@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:26:33+08:00",
+  "generated_at": "2026-12-16T09:45:48+08:00",
   "total": 12,
   "ok": 12,
   "blocked": 0,
@@ -21,10 +21,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1400,
-      "latency_ms": 2089,
+      "latency_ms": 1265,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:04+08:00"
+      "checked_at": "2026-12-16T09:45:23+08:00"
     },
     {
       "name": "twse_mi_index",
@@ -35,10 +35,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 270,
-      "latency_ms": 518,
+      "latency_ms": 637,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:04+08:00"
+      "checked_at": "2026-12-16T09:45:24+08:00"
     },
     {
       "name": "twse_margin",
@@ -48,11 +48,11 @@
       "description": "TWSE 融資融券餘額 → F9 融資使用率 / 融券比率",
       "status": "ok",
       "http_status": 200,
-      "records": 1320,
-      "latency_ms": 947,
+      "records": 1321,
+      "latency_ms": 872,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:05+08:00"
+      "checked_at": "2026-12-16T09:45:25+08:00"
     },
     {
       "name": "twse_valuation",
@@ -63,10 +63,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1086,
-      "latency_ms": 666,
+      "latency_ms": 1173,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:06+08:00"
+      "checked_at": "2026-12-16T09:45:26+08:00"
     },
     {
       "name": "twse_company_basic",
@@ -77,10 +77,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1098,
-      "latency_ms": 1290,
+      "latency_ms": 1177,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:07+08:00"
+      "checked_at": "2026-12-16T09:45:27+08:00"
     },
     {
       "name": "twse_stock_day",
@@ -90,25 +90,25 @@
       "description": "TWSE 月線 OHLCV（官方，價格歷史交叉校驗用）",
       "status": "ok",
       "http_status": 200,
-      "records": 10,
-      "latency_ms": 1472,
+      "records": 11,
+      "latency_ms": 956,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:09+08:00"
+      "checked_at": "2026-12-16T09:45:28+08:00"
     },
     {
       "name": "twse_fund_t86",
       "category": "public",
       "method": "GET",
-      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261214&response=json",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261215&response=json",
       "description": "TWSE 三大法人買賣超",
       "status": "ok",
       "http_status": 200,
       "records": 7,
-      "latency_ms": 1092,
+      "latency_ms": 1065,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:10+08:00"
+      "checked_at": "2026-12-16T09:45:29+08:00"
     },
     {
       "name": "tpex_daily_close",
@@ -118,11 +118,11 @@
       "description": "TPEx 上櫃每日收盤行情",
       "status": "ok",
       "http_status": 200,
-      "records": 13771,
-      "latency_ms": 16867,
+      "records": 13801,
+      "latency_ms": 9031,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:27+08:00"
+      "checked_at": "2026-12-16T09:45:38+08:00"
     },
     {
       "name": "tdcc_chip_grades",
@@ -133,10 +133,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 70635,
-      "latency_ms": 2849,
+      "latency_ms": 5482,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:29+08:00"
+      "checked_at": "2026-12-16T09:45:44+08:00"
     },
     {
       "name": "tdcc_holder_index",
@@ -147,10 +147,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 19999,
-      "latency_ms": 1943,
+      "latency_ms": 3087,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:31+08:00"
+      "checked_at": "2026-12-16T09:45:47+08:00"
     },
     {
       "name": "yahoo_chart",
@@ -160,11 +160,11 @@
       "description": "Yahoo Finance 價格歷史（CI 可用的價格來源）",
       "status": "ok",
       "http_status": 200,
-      "records": 485,
-      "latency_ms": 268,
+      "records": 487,
+      "latency_ms": 189,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:32+08:00"
+      "checked_at": "2026-12-16T09:45:47+08:00"
     },
     {
       "name": "mops_director",
@@ -175,10 +175,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 63,
-      "latency_ms": 867,
+      "latency_ms": 1015,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-15T07:26:33+08:00"
+      "checked_at": "2026-12-16T09:45:48+08:00"
     }
   ]
 }
