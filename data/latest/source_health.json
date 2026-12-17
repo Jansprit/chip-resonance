@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:26:04+08:00",
+  "generated_at": "2026-12-17T20:05:32+08:00",
   "total": 12,
   "ok": 12,
   "blocked": 0,
@@ -21,10 +21,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1400,
-      "latency_ms": 1363,
+      "latency_ms": 1162,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:36+08:00"
+      "checked_at": "2026-12-17T20:04:42+08:00"
     },
     {
       "name": "twse_mi_index",
@@ -35,10 +35,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 270,
-      "latency_ms": 691,
+      "latency_ms": 586,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:37+08:00"
+      "checked_at": "2026-12-17T20:04:43+08:00"
     },
     {
       "name": "twse_margin",
@@ -49,10 +49,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1321,
-      "latency_ms": 1972,
+      "latency_ms": 818,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:39+08:00"
+      "checked_at": "2026-12-17T20:04:43+08:00"
     },
     {
       "name": "twse_valuation",
@@ -63,10 +63,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1086,
-      "latency_ms": 837,
+      "latency_ms": 1187,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:39+08:00"
+      "checked_at": "2026-12-17T20:04:45+08:00"
     },
     {
       "name": "twse_company_basic",
@@ -77,10 +77,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1098,
-      "latency_ms": 1455,
+      "latency_ms": 1091,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:41+08:00"
+      "checked_at": "2026-12-17T20:04:46+08:00"
     },
     {
       "name": "twse_stock_day",
@@ -90,11 +90,11 @@
       "description": "TWSE 月線 OHLCV（官方，價格歷史交叉校驗用）",
       "status": "ok",
       "http_status": 200,
-      "records": 12,
-      "latency_ms": 1426,
+      "records": 13,
+      "latency_ms": 1390,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:42+08:00"
+      "checked_at": "2026-12-17T20:04:47+08:00"
     },
     {
       "name": "twse_fund_t86",
@@ -105,10 +105,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 7,
-      "latency_ms": 1519,
+      "latency_ms": 2432,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:44+08:00"
+      "checked_at": "2026-12-17T20:04:50+08:00"
     },
     {
       "name": "tpex_daily_close",
@@ -118,11 +118,11 @@
       "description": "TPEx 上櫃每日收盤行情",
       "status": "ok",
       "http_status": 200,
-      "records": 13766,
-      "latency_ms": 13946,
+      "records": 13771,
+      "latency_ms": 37117,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:25:58+08:00"
+      "checked_at": "2026-12-17T20:05:27+08:00"
     },
     {
       "name": "tdcc_chip_grades",
@@ -133,10 +133,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 70635,
-      "latency_ms": 2091,
+      "latency_ms": 1808,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:26:00+08:00"
+      "checked_at": "2026-12-17T20:05:28+08:00"
     },
     {
       "name": "tdcc_holder_index",
@@ -147,10 +147,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 19999,
-      "latency_ms": 2544,
+      "latency_ms": 2222,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:26:03+08:00"
+      "checked_at": "2026-12-17T20:05:31+08:00"
     },
     {
       "name": "yahoo_chart",
@@ -161,10 +161,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 487,
-      "latency_ms": 168,
+      "latency_ms": 162,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:26:03+08:00"
+      "checked_at": "2026-12-17T20:05:31+08:00"
     },
     {
       "name": "mops_director",
@@ -175,10 +175,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 63,
-      "latency_ms": 886,
+      "latency_ms": 926,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-17T00:26:04+08:00"
+      "checked_at": "2026-12-17T20:05:32+08:00"
     }
   ]
 }
