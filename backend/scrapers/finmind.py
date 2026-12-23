@@ -152,18 +152,38 @@ def fetch_stock_prices(
     start_date: str,
     end_date: str,
     client: Optional[HttpClient] = None,
+    errors: Optional[list[dict[str, str]]] = None,
 ) -> list[dict[str, Any]]:
-    """批次抓取多檔股票的歷史價格。"""
+    """批次抓取多檔股票的歷史價格。
+
+    單檔失敗不可拖垮整批（2026-12-21/22 CI 連續失敗的教訓）：
+    FinMind 免費層會間歇性回 400，一檔中招就讓整個來源 failed、
+    pipeline exit 1、後續合併與提交全被 skip，等於其他來源抓到的
+    資料也一起不更新。這裡逐檔隔離錯誤，失敗記錄進 ``errors``
+    （呼叫端據此把來源標成 partial）；**全部**失敗才拋例外，
+    讓來源如實標成 failed。
+    """
     all_rows = []
+    failures: list[dict[str, str]] = []
     for sid in stock_ids:
-        rows = fetch_dataset(
-            "TaiwanStockPrice",
-            stock_id=sid,
-            start_date=start_date,
-            end_date=end_date,
-            client=client,
-        )
+        try:
+            rows = fetch_dataset(
+                "TaiwanStockPrice",
+                stock_id=sid,
+                start_date=start_date,
+                end_date=end_date,
+                client=client,
+            )
+        except Exception as e:
+            failures.append({"code": sid, "error": str(e)})
+            continue
         all_rows.extend(rows)
+    if errors is not None:
+        errors.extend(failures)
+    if failures and len(failures) == len(stock_ids):
+        raise RuntimeError(
+            f"FinMind 全部 {len(stock_ids)} 檔都失敗：{failures[0]['error']}"
+        )
     return all_rows
 
 
