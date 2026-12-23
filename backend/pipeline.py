@@ -304,9 +304,20 @@ def run_finmind(out_dir: Path) -> dict:
         end = today.strftime("%Y-%m-%d")
         # 簡化版：先抓大盤代號（取個股清單從 universe.json）
         stock_ids = _select_codes(out_dir, 50)
-        prices = fetch_stock_prices(stock_ids, start, end, client=client)
+        errors: list[dict[str, str]] = []
+        prices = fetch_stock_prices(stock_ids, start, end, client=client,
+                                    errors=errors)
         finmind_save_latest(out_dir, "prices", prices, snapshot_date=taipei_today())
         status["rows_count"] = len(prices)
+        if errors:
+            # 部分個股失敗 = partial（有可用資料），不是 failed。
+            # pipeline_exit_code 對 partial 回 0，其餘來源照常合併提交。
+            status["status"] = "partial"
+            status["errors"] = errors
+            status["note"] = (
+                f"FinMind：{len(stock_ids) - len(errors)}/{len(stock_ids)} 檔成功；"
+                f"失敗範例 {errors[0]['code']}：{errors[0]['error']}"
+            )
         return status
     except (SourceBannedError, SourceDisabledError) as e:
         status["status"] = "disabled"
@@ -579,9 +590,17 @@ async def run_yahoo_price_async(out_dir: Path) -> dict:
         codes = _publish_codes()
         client = create_yahoo_client()
         results: list[dict[str, Any]] = []
+        errors: list[dict[str, str]] = []
         try:
             for code in codes:
-                bars = twse_fetch_price_history(code, client=client)
+                # 單檔失敗不可拖垮整批：舊版一檔拋例外就讓整個來源
+                # failed → pipeline exit 1 → 合併與提交全被 skip
+                # （2026-12-21/22 CI 連續失敗、資料停在 12/18）。
+                try:
+                    bars = twse_fetch_price_history(code, client=client)
+                except Exception as e:
+                    errors.append({"code": code, "error": str(e)})
+                    bars = []
                 results.append({"code": code, "bars": bars})
         finally:
             client.session.close()
@@ -589,9 +608,15 @@ async def run_yahoo_price_async(out_dir: Path) -> dict:
         ok = [r for r in results if r["bars"]]
         status["rows_count"] = len(ok)
         status["stocks_count"] = len(codes)
+        if errors:
+            status["errors"] = errors
         if not ok:
             status["status"] = "failed"
-            status["error"] = "Yahoo Finance 未回傳任何 K 線資料"
+            status["error"] = (
+                f"Yahoo Finance 未回傳任何 K 線資料"
+                + (f"；失敗範例 {errors[0]['code']}：{errors[0]['error']}"
+                   if errors else "")
+            )
         elif len(ok) < len(codes):
             status["status"] = "partial"
         status["note"] = f"Yahoo 日 K 線：{len(ok)}/{len(codes)} 檔成功"

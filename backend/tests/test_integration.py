@@ -178,6 +178,54 @@ def test_demo_subset_preserves_chip_fields():
     assert merged[0]["price"] == 2460  # demo 保留
     assert merged[0]["industry"] == "SEMI"
 
+def test_run_yahoo_price_isolates_single_stock_failure():
+    """
+    Yahoo 單檔失敗 = partial，不是 failed（2026-12-21/22 CI 連續失敗）。
+
+    舊版迴圈內不接例外，一檔拋錯就整批中斷、來源 failed →
+    pipeline exit 1 → 合併與提交全被 skip，資料停在 12/18。
+    """
+    import asyncio
+
+    def _fetch(code, client=None):
+        if code == "2454":
+            raise RuntimeError("HTTP 429")
+        return [{"date": "2026-12-22", "close": 100.0}]
+
+    fake_client = MagicMock()
+    with tempfile.TemporaryDirectory() as tmp, \
+            patch.object(pipeline, "_publish_codes",
+                         return_value=["2330", "2454", "2317"]), \
+            patch.object(pipeline, "create_yahoo_client",
+                         return_value=fake_client), \
+            patch.object(pipeline, "twse_fetch_price_history",
+                         side_effect=_fetch):
+        status = asyncio.run(pipeline.run_yahoo_price_async(Path(tmp)))
+
+    assert status["status"] == "partial", status
+    assert status["rows_count"] == 2
+    assert [e["code"] for e in status["errors"]] == ["2454"]
+    assert pipeline.pipeline_exit_code([status["status"]]) == 0
+
+
+def test_scrape_workflow_commits_despite_failed_source_but_stays_red():
+    """
+    scrape.yml：來源 failed 時資料照常合併提交，但 job 仍判失敗。
+
+    2026-12-21/22 兩次排程都是 pipeline exit 1 後 merge/commit 被
+    skip，公開資料停在 12/18。修法是 pipeline 步驟 continue-on-error
+    + 結尾 gate 依 outcome 判失敗；驗證步驟仍在 commit 之前，
+    壞資料不會被提交。這條測試釘住三個關鍵設定不被改回去。
+    """
+    yml = (Path(__file__).resolve().parents[2]
+           / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
+    assert "id: pipeline" in yml
+    assert "continue-on-error: true" in yml
+    assert "steps.pipeline.outcome == 'failure'" in yml
+    # gate 必須在 Commit 之後，否則又回到「先紅燈、資料不更新」
+    assert yml.index("Commit & push") < yml.index("Fail if pipeline")
+
+
 if __name__ == "__main__":
     # 自動發現所有 test_ 函式 —— 新增測試不可能再被靜默遺漏。
     # 見 backend/tests/_runner.py 的說明。

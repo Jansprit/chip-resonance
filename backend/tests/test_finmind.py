@@ -172,6 +172,50 @@ def test_day_trading_ratio_is_not_computable_from_free_tier():
     assert numeric == [], "免費層沒有任何可用的當沖量欄位 → dt_ratio 仍不可得"
 
 
+def test_fetch_stock_prices_isolates_single_stock_failure():
+    """
+    單檔失敗不可拖垮整批（2026-12-21/22 CI 連續失敗）。
+
+    FinMind 免費層間歇性回 400；舊版一檔中招就整批拋例外 →
+    來源 failed → pipeline exit 1 → 合併與提交全被 skip，
+    其他來源抓到的資料也一起不更新。現在逐檔隔離：
+    成功檔的資料照回，失敗記錄進 errors 讓呼叫端標 partial。
+    """
+    class _FakeClient:
+        def get_json(self, url, params=None, **kwargs):
+            sid = (params or {}).get("data_id", "?")
+            if sid == "2454":
+                return {"msg": "Your level is free", "status": 400, "data": []}
+            return {"msg": "success", "status": 200,
+                    "data": [{"stock_id": sid, "date": "2026-09-01"}]}
+
+    errors = []
+    rows = finmind.fetch_stock_prices(
+        ["2330", "2454", "2317"], "2026-09-01", "2026-09-02",
+        client=_FakeClient(), errors=errors)
+    assert {r["stock_id"] for r in rows} == {"2330", "2317"}
+    assert [e["code"] for e in errors] == ["2454"]
+    assert "Your level is free" in errors[0]["error"]
+
+
+def test_fetch_stock_prices_raises_when_all_stocks_fail():
+    """全部失敗必須拋例外，讓來源如實標 failed（不可假裝 partial）。"""
+    class _FakeClient:
+        def get_json(self, url, params=None, **kwargs):
+            return {"msg": "Your level is free", "status": 400, "data": []}
+
+    errors = []
+    try:
+        finmind.fetch_stock_prices(["2330", "2454"], "2026-09-01",
+                                   "2026-09-02", client=_FakeClient(),
+                                   errors=errors)
+    except RuntimeError as exc:
+        assert "全部 2 檔都失敗" in str(exc)
+        assert len(errors) == 2
+        return
+    raise AssertionError("全部失敗必須拋例外")
+
+
 if __name__ == "__main__":
     import sys as _sys
     from pathlib import Path as _Path
