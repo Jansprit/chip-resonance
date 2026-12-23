@@ -64,7 +64,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
 
+      # 單一來源 failed 時 pipeline 回 exit 1（紅燈訊號要保留，見 BUG-07），
+      # 但不可讓合併／驗證／提交跟著被 skip —— 2026-12-21/22 連續兩天
+      # 就是這樣：其餘來源都抓到了，公開資料卻停在 12/18 沒更新。
+      # continue-on-error 讓後續步驟照跑（驗證與 provenance 仍會擋壞資料，
+      # 它們失敗時 Commit 步驟照樣被 skip），最後的 gate 步驟再依
+      # outcome 把 job 判失敗，紅燈不消失。
       - name: Run pipeline (public subset)
+        id: pipeline
+        continue-on-error: true
         env:
           RL_JITTER: '1.0'
           PIPELINE_LIMIT: '20'
@@ -211,3 +219,11 @@ jobs:
             echo "- Sources:" >> $GITHUB_STEP_SUMMARY
             jq -r '.sources | to_entries[] | "  - \(.key): \(.value.status)"' data/latest/meta.json >> $GITHUB_STEP_SUMMARY
           fi
+
+      # 紅燈 gate：pipeline 有來源 failed 時，資料照常合併提交（上面），
+      # 但 job 最終仍判失敗，避免「來源壞了卻一片綠」。
+      - name: Fail if pipeline had a failed source
+        if: always() && steps.pipeline.outcome == 'failure'
+        run: |
+          echo "::error::Pipeline 有來源 failed（詳見 meta.json 的 sources 狀態）；其餘來源的資料已照常合併提交。"
+          exit 1
