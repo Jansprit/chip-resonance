@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:45:05+08:00",
+  "generated_at": "2026-12-25T20:44:03+08:00",
   "total": 12,
   "ok": 12,
   "blocked": 0,
@@ -20,11 +20,11 @@
       "description": "TWSE 每日收盤行情（全市場）",
       "status": "ok",
       "http_status": 200,
-      "records": 1401,
-      "latency_ms": 1456,
+      "records": 1406,
+      "latency_ms": 1298,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:33+08:00"
+      "checked_at": "2026-12-25T20:42:56+08:00"
     },
     {
       "name": "twse_mi_index",
@@ -35,10 +35,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 270,
-      "latency_ms": 660,
+      "latency_ms": 511,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:34+08:00"
+      "checked_at": "2026-12-25T20:42:56+08:00"
     },
     {
       "name": "twse_margin",
@@ -49,10 +49,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1321,
-      "latency_ms": 775,
+      "latency_ms": 917,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:34+08:00"
+      "checked_at": "2026-12-25T20:42:57+08:00"
     },
     {
       "name": "twse_valuation",
@@ -62,11 +62,11 @@
       "description": "TWSE 基本資料（殖利率）→ F5 現金殖利率",
       "status": "ok",
       "http_status": 200,
-      "records": 1087,
-      "latency_ms": 959,
+      "records": 1091,
+      "latency_ms": 641,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:35+08:00"
+      "checked_at": "2026-12-25T20:42:58+08:00"
     },
     {
       "name": "twse_company_basic",
@@ -76,11 +76,11 @@
       "description": "TWSE 公司基本資料（產業別 CID）→ F2 產業分類",
       "status": "ok",
       "http_status": 200,
-      "records": 1099,
-      "latency_ms": 1219,
+      "records": 1102,
+      "latency_ms": 1075,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:37+08:00"
+      "checked_at": "2026-12-25T20:42:59+08:00"
     },
     {
       "name": "twse_stock_day",
@@ -90,25 +90,25 @@
       "description": "TWSE 月線 OHLCV（官方，價格歷史交叉校驗用）",
       "status": "ok",
       "http_status": 200,
-      "records": 14,
-      "latency_ms": 1347,
+      "records": 18,
+      "latency_ms": 1025,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:38+08:00"
+      "checked_at": "2026-12-25T20:43:00+08:00"
     },
     {
       "name": "twse_fund_t86",
       "category": "public",
       "method": "GET",
-      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261217&response=json",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261224&response=json",
       "description": "TWSE 三大法人買賣超",
       "status": "ok",
       "http_status": 200,
       "records": 7,
-      "latency_ms": 1075,
+      "latency_ms": 990,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:39+08:00"
+      "checked_at": "2026-12-25T20:43:01+08:00"
     },
     {
       "name": "tpex_daily_close",
@@ -118,11 +118,11 @@
       "description": "TPEx 上櫃每日收盤行情",
       "status": "ok",
       "http_status": 200,
-      "records": 13675,
-      "latency_ms": 19225,
+      "records": 13776,
+      "latency_ms": 56297,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:44:58+08:00"
+      "checked_at": "2026-12-25T20:43:57+08:00"
     },
     {
       "name": "tdcc_chip_grades",
@@ -132,11 +132,11 @@
       "description": "集保持股分級（1-5）→ F1 大戶持股比例 / F8",
       "status": "ok",
       "http_status": 200,
-      "records": 70635,
-      "latency_ms": 2850,
+      "records": 70788,
+      "latency_ms": 2497,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:45:01+08:00"
+      "checked_at": "2026-12-25T20:44:00+08:00"
     },
     {
       "name": "tdcc_holder_index",
@@ -147,10 +147,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 19999,
-      "latency_ms": 2198,
+      "latency_ms": 1839,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:45:03+08:00"
+      "checked_at": "2026-12-25T20:44:02+08:00"
     },
     {
       "name": "yahoo_chart",
@@ -161,10 +161,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 487,
-      "latency_ms": 318,
+      "latency_ms": 510,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:45:04+08:00"
+      "checked_at": "2026-12-25T20:44:02+08:00"
     },
     {
       "name": "mops_director",
@@ -175,10 +175,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 63,
-      "latency_ms": 826,
+      "latency_ms": 1110,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-18T19:45:05+08:00"
+      "checked_at": "2026-12-25T20:44:03+08:00"
     }
   ]
 }
