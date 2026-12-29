@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T20:42:54+08:00",
+  "generated_at": "2026-12-29T22:01:38+08:00",
   "mode": "point_in_time",
   "sufficient_data": true,
   "sufficient_for_strategy": true,
   "min_weeks_required": 8,
   "min_weeks_for_strategy": 12,
-  "snapshot_count": 32,
+  "snapshot_count": 33,
   "snapshot_dates": [
     "2026-10-22",
     "2026-10-27",
@@ -38,7 +38,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-29"
   ],
   "rebalance_dates": [
     "2026-10-27",
@@ -72,58 +73,59 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-01"
   ],
   "holding_weeks": 4,
   "quantiles": 5,
   "price_series_count": 43,
-  "forward_return_samples": 559,
+  "forward_return_samples": 670,
   "factor_row_coverage": {
-    "F1": 1036,
-    "F2": 1188,
-    "F3": 516,
+    "F1": 1073,
+    "F2": 1225,
+    "F3": 532,
     "F4": 0,
     "F5": 0,
     "F6": 0,
-    "F8": 1188,
-    "F10": 1036
+    "F8": 1225,
+    "F10": 1073
   },
   "walk_forward_segments": 0,
   "walk_forward": [],
   "factors": {
     "F1": {
       "factor": "F1",
-      "samples": 407,
-      "ic": 0.055925190093403174,
-      "rank_ic": 0.0482162815722618,
+      "samples": 518,
+      "ic": 0.07284445029634513,
+      "rank_ic": 0.0696810252793164,
       "quantiles": [
         {
           "quantile": 1,
-          "count": 81,
-          "mean_return": -0.14422390713143665
+          "count": 103,
+          "mean_return": -0.12714779722312672
         },
         {
           "quantile": 2,
-          "count": 81,
-          "mean_return": 0.007188458994777068
+          "count": 104,
+          "mean_return": -0.002297135865390615
         },
         {
           "quantile": 3,
-          "count": 82,
-          "mean_return": -0.05304584038548394
+          "count": 103,
+          "mean_return": -0.07257799496682847
         },
         {
           "quantile": 4,
-          "count": 81,
-          "mean_return": -0.003020388797852294
+          "count": 104,
+          "mean_return": -0.00373335977741863
         },
         {
           "quantile": 5,
-          "count": 82,
-          "mean_return": -0.05997041379245052
+          "count": 104,
+          "mean_return": -0.05902174319251663
         }
       ],
-      "quantile_spread": 0.08425349333898613,
+      "quantile_spread": 0.06812605403061009,
       "monotonic": false,
       "ic_ir_threshold": 0.02,
       "verdict": "keep",
@@ -138,28 +140,31 @@
         0.03924395730611871,
         0.13314497533396466,
         0.23685820237329724,
-        0.18491105573308833
+        0.18491105573308833,
+        0.1659245035993972,
+        0.12195463869130348,
+        0.10446895195482711
       ],
-      "ic_periods": 11,
-      "icir": 0.9304237372766433,
-      "ic_t_stat": 3.0858664325868346,
+      "ic_periods": 14,
+      "icir": 1.0063409604250868,
+      "ic_t_stat": 3.7653830881877086,
       "long_short": {
-        "periods": 11,
+        "periods": 14,
         "metrics": {
-          "periods": 11,
-          "total_return": 0.8942369374208232,
-          "annualized_return": 1948.8379271135439,
-          "sharpe": 7.453961060759541,
+          "periods": 14,
+          "total_return": 1.7737277161772265,
+          "annualized_return": 4322.477581939934,
+          "sharpe": 9.141297928464853,
           "max_drawdown": -7.977430120135153,
-          "hit_rate": 0.8181818181818182
+          "hit_rate": 0.8571428571428571
         },
         "gross_metrics": {
-          "periods": 11,
-          "total_return": 1.2274074980958072,
-          "annualized_return": 4307.008914444709,
-          "sharpe": 9.356795042595518,
+          "periods": 14,
+          "total_return": 2.3987548754064654,
+          "annualized_return": 9307.488686717648,
+          "sharpe": 10.996020790095002,
           "max_drawdown": -4.94054156067103,
-          "hit_rate": 0.8181818181818182
+          "hit_rate": 0.8571428571428571
         },
         "last": {
           "factor": "F1",
@@ -182,49 +187,49 @@
             "8046",
             "3189"
           ],
-          "long_return": 0.027476027891938877,
-          "short_return": -0.13537273612554782,
-          "gross_return": 0.16284876401748669,
+          "long_return": -0.024854279621728433,
+          "short_return": -0.1802648954677417,
+          "gross_return": 0.15541061584601326,
           "cost": 0.0157,
-          "net_return": 0.1471487640174867,
-          "as_of": "2026-11-23",
-          "rebalance_date": "2026-11-26"
+          "net_return": 0.13971061584601327,
+          "as_of": "2026-11-26",
+          "rebalance_date": "2026-12-01"
         }
       }
     },
     "F2": {
       "factor": "F2",
-      "samples": 559,
-      "ic": -0.26898064242641073,
-      "rank_ic": -0.2958008499270434,
+      "samples": 670,
+      "ic": -0.23365110640217304,
+      "rank_ic": -0.2690702431235799,
       "quantiles": [
         {
           "quantile": 1,
-          "count": 111,
-          "mean_return": -0.08871923526207591
+          "count": 134,
+          "mean_return": -0.09296593614930589
         },
         {
           "quantile": 2,
-          "count": 112,
-          "mean_return": -0.0024748623067299253
+          "count": 134,
+          "mean_return": 0.012948994997745227
         },
         {
           "quantile": 3,
-          "count": 112,
-          "mean_return": -0.018710961339799433
+          "count": 134,
+          "mean_return": -0.035687055281871355
         },
         {
           "quantile": 4,
-          "count": 112,
-          "mean_return": -0.10987709580285247
+          "count": 134,
+          "mean_return": -0.10990947469260444
         },
         {
           "quantile": 5,
-          "count": 112,
-          "mean_return": -0.0904683295005938
+          "count": 134,
+          "mean_return": -0.083227340789194
         }
       ],
-      "quantile_spread": -0.0017490942385178926,
+      "quantile_spread": 0.009738595360111887,
       "monotonic": false,
       "ic_ir_threshold": 0.02,
       "verdict": "keep",
@@ -243,40 +248,43 @@
         -0.29770917381668066,
         -0.4784266091325401,
         -0.33146216261017486,
-        -0.355954789165626
+        -0.355954789165626,
+        -0.3674372617110911,
+        0.1756278096531885,
+        -0.013685355796978512
       ],
-      "ic_periods": 15,
-      "icir": -1.4630859722815845,
-      "ic_t_stat": -5.666507604716263,
+      "ic_periods": 18,
+      "icir": -1.099612041140251,
+      "ic_t_stat": -4.6652587857879135,
       "long_short": {
-        "periods": 15,
+        "periods": 18,
         "metrics": {
-          "periods": 15,
-          "total_return": -0.11620353672145056,
-          "annualized_return": -34.83398477221375,
-          "sharpe": -1.0128330108291217,
+          "periods": 18,
+          "total_return": 0.15854478154290685,
+          "annualized_return": 52.98084343903366,
+          "sharpe": 1.109696764614521,
           "max_drawdown": -13.682456206258564,
-          "hit_rate": 0.4
+          "hit_rate": 0.4444444444444444
         },
         "gross_metrics": {
-          "periods": 15,
-          "total_return": 0.11889922344822001,
-          "annualized_return": 47.61892480169128,
-          "sharpe": 1.269994640362527,
+          "periods": 18,
+          "total_return": 0.5309329133852447,
+          "annualized_return": 242.22977801979465,
+          "sharpe": 2.78503816305965,
           "max_drawdown": -9.376815566077212,
-          "hit_rate": 0.5333333333333333
+          "hit_rate": 0.6111111111111112
         },
         "last": {
           "factor": "F2",
           "n_pairs": 37,
           "long_codes": [
             "6505",
+            "2634",
+            "2610",
             "1303",
             "1326",
-            "2886",
-            "2891",
-            "2882",
-            "2884"
+            "2618",
+            "2615"
           ],
           "short_codes": [
             "2330",
@@ -287,49 +295,49 @@
             "8046",
             "3189"
           ],
-          "long_return": -0.12368629284923517,
-          "short_return": -0.13537273612554782,
-          "gross_return": 0.011686443276312644,
+          "long_return": -0.055259108204453775,
+          "short_return": -0.1802648954677417,
+          "gross_return": 0.12500578726328793,
           "cost": 0.0157,
-          "net_return": -0.0040135567236873546,
-          "as_of": "2026-11-23",
-          "rebalance_date": "2026-11-26"
+          "net_return": 0.10930578726328793,
+          "as_of": "2026-11-26",
+          "rebalance_date": "2026-12-01"
         }
       }
     },
     "F3": {
       "factor": "F3",
-      "samples": 244,
-      "ic": 0.003434574331082381,
-      "rank_ic": -0.015007913202015694,
+      "samples": 292,
+      "ic": -0.004169483577974456,
+      "rank_ic": -0.03794937921726905,
       "quantiles": [
         {
           "quantile": 1,
-          "count": 48,
-          "mean_return": -0.1463056657597709
+          "count": 58,
+          "mean_return": -0.13913334989529919
         },
         {
           "quantile": 2,
-          "count": 49,
-          "mean_return": -0.06174823542641366
+          "count": 58,
+          "mean_return": -0.0600839941434065
         },
         {
           "quantile": 3,
-          "count": 49,
-          "mean_return": -0.08901430889230212
+          "count": 59,
+          "mean_return": -0.1049778035191588
         },
         {
           "quantile": 4,
-          "count": 49,
-          "mean_return": -0.053685818525453836
+          "count": 58,
+          "mean_return": -0.051214520941692265
         },
         {
           "quantile": 5,
-          "count": 49,
-          "mean_return": -0.09852529351102055
+          "count": 59,
+          "mean_return": -0.09895355625581659
         }
       ],
-      "quantile_spread": 0.04778037224875034,
+      "quantile_spread": 0.0401797936394826,
       "monotonic": false,
       "ic_ir_threshold": 0.02,
       "verdict": "downweight_or_remove",
@@ -348,35 +356,38 @@
         -0.14451293422254477,
         0.04636046134334375,
         0.07851307729275336,
-        -0.06445933757110704
+        -0.06445933757110704,
+        -0.018787821807759352,
+        -0.04271133603562464,
+        -0.04513480273017285
       ],
-      "ic_periods": 15,
-      "icir": -0.05723320458826056,
-      "ic_t_stat": -0.22166324822041505,
+      "ic_periods": 18,
+      "icir": -0.07842153278603049,
+      "ic_t_stat": -0.3327143857442719,
       "long_short": {
-        "periods": 15,
+        "periods": 18,
         "metrics": {
-          "periods": 15,
-          "total_return": -0.31087164735662676,
-          "annualized_return": -72.49317842962748,
-          "sharpe": -1.1407612488339547,
-          "max_drawdown": -58.00800913338276,
-          "hit_rate": 0.2
+          "periods": 18,
+          "total_return": -0.41694668369291454,
+          "annualized_return": -78.95459808475537,
+          "sharpe": -1.6374861126574023,
+          "max_drawdown": -64.47168449940649,
+          "hit_rate": 0.16666666666666666
         },
         "gross_metrics": {
-          "periods": 15,
-          "total_return": -0.12319978803197862,
-          "annualized_return": -36.604917222046126,
-          "sharpe": -0.16278471600389904,
-          "max_drawdown": -50.23360261995289,
-          "hit_rate": 0.2
+          "periods": 18,
+          "total_return": -0.22059477083325651,
+          "annualized_return": -51.323847396371626,
+          "sharpe": -0.5776702782588179,
+          "max_drawdown": -55.76165490683809,
+          "hit_rate": 0.16666666666666666
         },
         "last": {
           "factor": "F3",
           "n_pairs": 16,
           "long_codes": [
-            "2891",
             "2884",
+            "2891",
             "2454"
           ],
           "short_codes": [
@@ -384,13 +395,13 @@
             "3711",
             "2886"
           ],
-          "long_return": -0.10506812647480208,
-          "short_return": -0.04418391468860875,
-          "gross_return": -0.06088421178619333,
+          "long_return": -0.11469316986806703,
+          "short_return": -0.09871893663041169,
+          "gross_return": -0.015974233237655344,
           "cost": 0.0157,
-          "net_return": -0.07658421178619333,
-          "as_of": "2026-11-23",
-          "rebalance_date": "2026-11-26"
+          "net_return": -0.03167423323765534,
+          "as_of": "2026-11-26",
+          "rebalance_date": "2026-12-01"
         }
       }
     },
@@ -501,40 +512,40 @@
     },
     "F8": {
       "factor": "F8",
-      "samples": 559,
-      "ic": 0.012157033318803284,
-      "rank_ic": 0.03499396843033354,
+      "samples": 670,
+      "ic": 0.05013748477652241,
+      "rank_ic": 0.07714872531674491,
       "quantiles": [
         {
           "quantile": 1,
-          "count": 111,
-          "mean_return": -0.08098096096172258
+          "count": 134,
+          "mean_return": -0.07449252773730408
         },
         {
           "quantile": 2,
-          "count": 112,
-          "mean_return": -0.06753974179863782
+          "count": 134,
+          "mean_return": -0.0932945884738951
         },
         {
           "quantile": 3,
-          "count": 112,
-          "mean_return": -0.04032111363619691
+          "count": 134,
+          "mean_return": -0.028036575372934223
         },
         {
           "quantile": 4,
-          "count": 112,
-          "mean_return": -0.08655375479161335
+          "count": 134,
+          "mean_return": -0.07684456860756748
         },
         {
           "quantile": 5,
-          "count": 112,
-          "mean_return": -0.03478582128905626
+          "count": 134,
+          "mean_return": -0.03617255172352954
         }
       ],
-      "quantile_spread": 0.04619513967266632,
+      "quantile_spread": 0.03831997601377454,
       "monotonic": false,
       "ic_ir_threshold": 0.02,
-      "verdict": "downweight_or_remove",
+      "verdict": "keep",
       "ic_series": [
         -0.13681977856625063,
         -0.1588676972130379,
@@ -550,40 +561,43 @@
         -0.04431200332686513,
         0.25284707210447227,
         0.0850605303711865,
-        0.1964222776233486
+        0.1964222776233486,
+        0.18707123667339645,
+        0.2979057765867505,
+        0.25619599163318835
       ],
-      "ic_periods": 15,
-      "icir": 0.3919274959598264,
-      "ic_t_stat": 1.5179286647731824,
+      "ic_periods": 18,
+      "icir": 0.5488893119467136,
+      "ic_t_stat": 2.3287401275900366,
       "long_short": {
-        "periods": 15,
+        "periods": 18,
         "metrics": {
-          "periods": 15,
-          "total_return": 1.4185873405050722,
-          "annualized_return": 2036.3914005302383,
-          "sharpe": 7.866097678027593,
+          "periods": 18,
+          "total_return": 2.3915817261860743,
+          "annualized_return": 3306.224532103109,
+          "sharpe": 9.178250166200693,
           "max_drawdown": -5.734094644526266,
-          "hit_rate": 0.8
+          "hit_rate": 0.8333333333333334
         },
         "gross_metrics": {
-          "periods": 15,
-          "total_return": 2.0159428099118046,
-          "annualized_return": 4491.981044892235,
-          "sharpe": 9.851494654263156,
+          "periods": 18,
+          "total_return": 3.409732061367097,
+          "annualized_return": 7171.6882362990045,
+          "sharpe": 11.187294245490637,
           "max_drawdown": -2.660591318910732,
-          "hit_rate": 0.8
+          "hit_rate": 0.8333333333333334
         },
         "last": {
           "factor": "F8",
           "n_pairs": 37,
           "long_codes": [
-            "2610",
             "2474",
             "2609",
-            "2603",
             "4133",
+            "2886",
             "2891",
-            "2882"
+            "2882",
+            "2884"
           ],
           "short_codes": [
             "2454",
@@ -594,52 +608,52 @@
             "3189",
             "2227"
           ],
-          "long_return": -0.01493971439243001,
-          "short_return": -0.13668806422046395,
-          "gross_return": 0.12174834982803394,
+          "long_return": -0.04477628100038722,
+          "short_return": -0.17189255994536248,
+          "gross_return": 0.12711627894497526,
           "cost": 0.0157,
-          "net_return": 0.10604834982803393,
-          "as_of": "2026-11-23",
-          "rebalance_date": "2026-11-26"
+          "net_return": 0.11141627894497527,
+          "as_of": "2026-11-26",
+          "rebalance_date": "2026-12-01"
         }
       }
     },
     "F10": {
       "factor": "F10",
-      "samples": 407,
-      "ic": -0.016279205870797106,
-      "rank_ic": -0.050721752258034464,
+      "samples": 518,
+      "ic": -0.08680228207905678,
+      "rank_ic": -0.12220233674232459,
       "quantiles": [
         {
           "quantile": 1,
-          "count": 81,
-          "mean_return": -0.08811179844550271
+          "count": 103,
+          "mean_return": -0.08774266856335498
         },
         {
           "quantile": 2,
-          "count": 81,
-          "mean_return": -0.07201230120224712
+          "count": 104,
+          "mean_return": -0.02013919926693736
         },
         {
           "quantile": 3,
-          "count": 82,
-          "mean_return": 0.014642587205783023
+          "count": 103,
+          "mean_return": -0.013149933831604023
         },
         {
           "quantile": 4,
-          "count": 81,
-          "mean_return": -0.10215944380001758
+          "count": 104,
+          "mean_return": -0.08691180447116506
         },
         {
           "quantile": 5,
-          "count": 82,
-          "mean_return": -0.006921716657208964
+          "count": 104,
+          "mean_return": -0.05588410575957533
         }
       ],
-      "quantile_spread": 0.08119008178829375,
+      "quantile_spread": 0.031858562803779654,
       "monotonic": false,
       "ic_ir_threshold": 0.02,
-      "verdict": "downweight_or_remove",
+      "verdict": "keep",
       "ic_series": [
         -0.24587100613022098,
         -0.4180098454732328,
@@ -651,28 +665,31 @@
         0.25879740423614583,
         -0.10241488159984781,
         -0.04733129256537494,
-        -0.1322318678882904
+        -0.1322318678882904,
+        -0.2607399824117574,
+        -0.32696596297238445,
+        -0.2970549642884154
       ],
-      "ic_periods": 11,
-      "icir": -0.12080338810493421,
-      "ic_t_stat": -0.40065951174774944,
+      "ic_periods": 14,
+      "icir": -0.3551361846072445,
+      "ic_t_stat": -1.3287979284464104,
       "long_short": {
-        "periods": 11,
+        "periods": 14,
         "metrics": {
-          "periods": 11,
-          "total_return": 0.6121416632676562,
-          "annualized_return": 855.9859274999405,
-          "sharpe": 4.541145533995449,
-          "max_drawdown": -7.71092017426942,
-          "hit_rate": 0.6363636363636364
+          "periods": 14,
+          "total_return": 0.29664225306704295,
+          "annualized_return": 162.44985937362864,
+          "sharpe": 1.931122772304977,
+          "max_drawdown": -21.669693159123547,
+          "hit_rate": 0.5
         },
         "gross_metrics": {
-          "periods": 11,
-          "total_return": 0.9004574928994118,
-          "annualized_return": 1980.8394641600887,
-          "sharpe": 6.058134828397495,
-          "max_drawdown": -4.669108191245286,
-          "hit_rate": 0.6363636363636364
+          "periods": 14,
+          "total_return": 0.6072704600237637,
+          "annualized_return": 482.7379351255389,
+          "sharpe": 3.3129564837847183,
+          "max_drawdown": -16.307024730257822,
+          "hit_rate": 0.5
         },
         "last": {
           "factor": "F10",
@@ -695,16 +712,16 @@
             "2609",
             "2615"
           ],
-          "long_return": -0.023084806533013053,
-          "short_return": -0.012681429568535288,
-          "gross_return": -0.010403376964477766,
+          "long_return": -0.06829492444882375,
+          "short_return": -0.02281128307469939,
+          "gross_return": -0.04548364137412436,
           "cost": 0.0157,
-          "net_return": -0.026103376964477766,
-          "as_of": "2026-11-23",
-          "rebalance_date": "2026-11-26"
+          "net_return": -0.06118364137412436,
+          "as_of": "2026-11-26",
+          "rebalance_date": "2026-12-01"
         }
       }
     }
   },
-  "note": "已累積 32 週 point-in-time 快照，本報告的統計結果可用於因子去留判斷。"
+  "note": "已累積 33 週 point-in-time 快照，本報告的統計結果可用於因子去留判斷。"
 }

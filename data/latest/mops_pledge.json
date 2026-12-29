@@ -145,11 +145,11 @@
   },
   {
     "code": "2615",
-    "events": 0,
+    "events": 1,
     "pledged_total": 0.0,
-    "released_total": 0.0,
+    "released_total": 3000000.0,
     "cumulative_max": 0.0,
-    "no_data": true
+    "no_data": false
   },
   {
     "code": "2618",
