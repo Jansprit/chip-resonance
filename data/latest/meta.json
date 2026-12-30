@@ -1,8 +1,8 @@
 {
-  "last_update_taipei": "2026-12-29T22:01:35.829000+08:00",
-  "snapshot_date": "2026-12-29",
-  "previous_snapshot_date": "2026-12-25",
-  "data_freshness_hours": 96,
+  "last_update_taipei": "2026-12-30T21:13:06.613578+08:00",
+  "snapshot_date": "2026-12-30",
+  "previous_snapshot_date": "2026-12-29",
+  "data_freshness_hours": 24,
   "sources": {
     "twse": {
       "status": "ok",
