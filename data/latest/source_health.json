@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T21:13:56+08:00",
+  "generated_at": "2026-12-31T21:36:45+08:00",
   "total": 12,
-  "ok": 12,
+  "ok": 10,
   "blocked": 0,
-  "empty": 0,
-  "error": 0,
+  "empty": 1,
+  "error": 1,
   "public_total": 12,
-  "public_ok": 12,
-  "degraded": false,
+  "public_ok": 10,
+  "degraded": true,
   "categories": [
     "public"
   ],
@@ -21,10 +21,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1406,
-      "latency_ms": 1117,
+      "latency_ms": 2008,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:08+08:00"
+      "checked_at": "2026-12-31T21:35:08+08:00"
     },
     {
       "name": "twse_mi_index",
@@ -35,10 +35,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 270,
-      "latency_ms": 441,
+      "latency_ms": 781,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:09+08:00"
+      "checked_at": "2026-12-31T21:35:09+08:00"
     },
     {
       "name": "twse_margin",
@@ -49,10 +49,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1321,
-      "latency_ms": 800,
+      "latency_ms": 1077,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:09+08:00"
+      "checked_at": "2026-12-31T21:35:10+08:00"
     },
     {
       "name": "twse_valuation",
@@ -63,10 +63,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1091,
-      "latency_ms": 849,
+      "latency_ms": 1156,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:10+08:00"
+      "checked_at": "2026-12-31T21:35:11+08:00"
     },
     {
       "name": "twse_company_basic",
@@ -77,10 +77,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 1102,
-      "latency_ms": 1082,
+      "latency_ms": 1478,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:11+08:00"
+      "checked_at": "2026-12-31T21:35:12+08:00"
     },
     {
       "name": "twse_stock_day",
@@ -90,25 +90,25 @@
       "description": "TWSE 月線 OHLCV（官方，價格歷史交叉校驗用）",
       "status": "ok",
       "http_status": 200,
-      "records": 21,
-      "latency_ms": 1307,
+      "records": 22,
+      "latency_ms": 1465,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:13+08:00"
+      "checked_at": "2026-12-31T21:35:14+08:00"
     },
     {
       "name": "twse_fund_t86",
       "category": "public",
       "method": "GET",
-      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261229&response=json",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261230&response=json",
       "description": "TWSE 三大法人買賣超",
       "status": "ok",
       "http_status": 200,
       "records": 7,
-      "latency_ms": 1378,
+      "latency_ms": 1409,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:14+08:00"
+      "checked_at": "2026-12-31T21:35:15+08:00"
     },
     {
       "name": "tpex_daily_close",
@@ -116,13 +116,13 @@
       "method": "GET",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
       "description": "TPEx 上櫃每日收盤行情",
-      "status": "ok",
-      "http_status": 200,
-      "records": 13862,
-      "latency_ms": 35894,
-      "error": null,
+      "status": "error",
+      "http_status": null,
+      "records": 0,
+      "latency_ms": 82445,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.",
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:50+08:00"
+      "checked_at": "2026-12-31T21:36:38+08:00"
     },
     {
       "name": "tdcc_chip_grades",
@@ -133,10 +133,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 70788,
-      "latency_ms": 3198,
+      "latency_ms": 3739,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:53+08:00"
+      "checked_at": "2026-12-31T21:36:42+08:00"
     },
     {
       "name": "tdcc_holder_index",
@@ -147,10 +147,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 19999,
-      "latency_ms": 1789,
+      "latency_ms": 2348,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:55+08:00"
+      "checked_at": "2026-12-31T21:36:44+08:00"
     },
     {
       "name": "yahoo_chart",
@@ -161,10 +161,10 @@
       "status": "ok",
       "http_status": 200,
       "records": 486,
-      "latency_ms": 80,
+      "latency_ms": 123,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:55+08:00"
+      "checked_at": "2026-12-31T21:36:44+08:00"
     },
     {
       "name": "mops_director",
@@ -172,13 +172,13 @@
       "method": "POST",
       "url": "https://mopsov.twse.com.tw/mops/web/ajax_stapap1",
       "description": "MOPS 董監持股 → F3 董監籌碼背離",
-      "status": "ok",
+      "status": "empty",
       "http_status": 200,
-      "records": 63,
-      "latency_ms": 806,
+      "records": 0,
+      "latency_ms": 809,
       "error": null,
       "blocked_reason": "",
-      "checked_at": "2026-12-30T21:13:56+08:00"
+      "checked_at": "2026-12-31T21:36:45+08:00"
     }
   ]
 }
